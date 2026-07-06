@@ -3,6 +3,7 @@ import model.ExcursionCultural;
 import data.GestorServicios;
 import model.PaseoLacustre;
 import model.RutaGastronomica;
+import model.ServicioTuristico;
 
 /**
  * Clase principal del sistema de Llanquihue Tour.
@@ -40,6 +41,14 @@ public class Main {
         for (RutaGastronomica rutaGastronomica : gestor.getRutasGastronomicas()) {
             System.out.println(rutaGastronomica);
         }
+
+        System.out.println("");
+        System.out.println("----- SERVICIOS TURISTICOS -----");
+        for (ServicioTuristico servicio : gestor.getServicios()) {
+            servicio.mostrarInformacion();
+            System.out.println("");
+        }
+
 
     }
 

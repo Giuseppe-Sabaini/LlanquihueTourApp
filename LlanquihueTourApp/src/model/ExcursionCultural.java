@@ -22,17 +22,26 @@ public class ExcursionCultural extends ServicioTuristico {
         this.ciudadActual = ciudadActual;
     }
 
+    @Override
+    public void mostrarInformacion () {
+        super.mostrarInformacion();
+        System.out.println("Lugar Historico: " + getLugarHistorico());
+        System.out.println("Ciudad Actual: " + getCiudadActual());
+    }
+
+
     public String getLugarHistorico() {
         return lugarHistorico;
+    }
+
+    public String getCiudadActual() {
+        return ciudadActual;
     }
 
     public void setLugarHistorico(String lugarHistorico) {
         this.lugarHistorico = lugarHistorico;
     }
 
-    public String getCiudadActual() {
-        return ciudadActual;
-    }
 
     public void setCiudadActual(String ciudadActual) {
         this.ciudadActual = ciudadActual;

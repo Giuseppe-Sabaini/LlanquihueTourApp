@@ -23,6 +23,14 @@ public class PaseoLacustre extends ServicioTuristico {
         this.personasAbordo = personasAbordo;
     }
 
+    @Override
+    public void mostrarInformacion () {
+        super.mostrarInformacion();
+        System.out.println("Tipo de embarcacion: " + getTipoEmbarcacion());
+        System.out.println("Personas Abordo: " + getPersonasAbordo());
+    }
+
+
     public String getTipoEmbarcacion() {
         return tipoEmbarcacion;
     }

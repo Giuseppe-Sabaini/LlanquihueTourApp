@@ -18,6 +18,13 @@ public class ServicioTuristico {
         this.duracionHoras = duracionHoras;
     }
 
+
+    public void mostrarInformacion() {
+        System.out.println("Nombre del Servicio: " + getNombre());
+        System.out.println("Duracion del Viaje: " + getDuracionHoras() + " horas");
+
+    }
+
     public String getNombre() {
         return nombre;
     }
@@ -38,4 +45,6 @@ public class ServicioTuristico {
     public String toString() {
         return "Nombre del Servicio: " + nombre + " | Duracion en horas del Tour: " + duracionHoras;
     }
+
+
 }
