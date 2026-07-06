@@ -13,7 +13,7 @@
 Este proyecto corresponde a la evaluacion de la semana 6 de la asignatura Desarollo Orientado a Objetos, el Proyecto es una agencia de tour llamada 
 Llanquihue, que los datos de sus Excursiones Culturales, PaseosLacustres, y RutasGastronomicas, Este proyecto Aplica los principios de Encapsulamiento, Herencia, Super, ArrayList, mostrando toda la informacion por consola.
 
-Proyecto Actualizado, Ahora añade sistema de Polimorfismo (mostrarInformacion())
+Proyecto Actualizado, Ahora añade metodo de Polimorfismo (mostrarInformacion()), que permite la sobrescritura.
 ***
 
 # 🧱 Estructura General del Proyecto
