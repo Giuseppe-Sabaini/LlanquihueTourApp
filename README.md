@@ -12,6 +12,8 @@
 # Descripcion general del sistema
 Este proyecto corresponde a la evaluacion de la semana 6 de la asignatura Desarollo Orientado a Objetos, el Proyecto es una agencia de tour llamada 
 Llanquihue, que los datos de sus Excursiones Culturales, PaseosLacustres, y RutasGastronomicas, Este proyecto Aplica los principios de Encapsulamiento, Herencia, Super, ArrayList, mostrando toda la informacion por consola.
+
+Proyecto Actualizado, Ahora añade sistema de Polimorfismo (mostrarInformacion())
 ***
 
 # 🧱 Estructura General del Proyecto
@@ -34,4 +36,4 @@ https://github.com/Giuseppe-Sabaini/LlanquihueTourApp.git
 3. Ejecuta el archivo Main.java desde el paquete ui.
 
 ***
-Repositorio GitHub: https://github.com/Giuseppe-Sabaini/LlanquihueTourApp.git  Fecha de entrega: 29/6/26 23:59
+Repositorio GitHub: https://github.com/Giuseppe-Sabaini/LlanquihueTourApp.git  Fecha de entrega: 6/7/26 23:59
