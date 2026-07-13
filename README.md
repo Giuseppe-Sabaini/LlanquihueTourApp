@@ -13,7 +13,7 @@
 Este proyecto corresponde a la evaluacion de la semana 6 de la asignatura Desarollo Orientado a Objetos, el Proyecto es una agencia de tour llamada 
 Llanquihue, que los datos de sus Excursiones Culturales, PaseosLacustres, y RutasGastronomicas, Este proyecto Aplica los principios de Encapsulamiento, Herencia, Super, ArrayList, mostrando toda la informacion por un JFrame, permitiendo ver el historial de Excursiones y Agregar Excursiones.
 
-Proyecto Actualizado, Ahora añade interface con el metodo mostrarResumen() y el metodo instanceof, tambien se agrego un JFrame que mostrara la informacion
+⭐ Proyecto Actualizado, Ahora añade interface con el metodo mostrarResumen() y el metodo instanceof, tambien se agrego un JFrame que mostrara la informacion
 de cada Excursion y permitira agregar mas Excursiones.
 ***
 
