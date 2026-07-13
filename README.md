@@ -37,4 +37,4 @@ https://github.com/Giuseppe-Sabaini/LlanquihueTourApp.git
 3. Ejecuta el archivo Main.java desde el paquete ui.
 
 ***
-Repositorio GitHub: https://github.com/Giuseppe-Sabaini/LlanquihueTourApp.git  Fecha de entrega: 6/7/26 23:59
+Repositorio GitHub: https: https://github.com/Giuseppe-Sabaini/LlanquihueTourApp.git  Fecha de entrega: 13/7/26 23:59
