@@ -12,22 +12,10 @@ public class PaseoLacustre extends ServicioTuristico {
     private String tipoEmbarcacion;
     private int personasAbordo;
 
-
-    public PaseoLacustre(String nombre, int duracionHoras) {
-        super(nombre, duracionHoras);
-    }
-
-    public PaseoLacustre(String nombre, int duracionHoras, String tipoEmbarcacion, int personasAbordo) {
-        super(nombre, duracionHoras);
+    public PaseoLacustre(String nombre, int duracionHoras, String lugarTuristico, String tipoEmbarcacion, int personasAbordo) {
+        super(nombre, duracionHoras, lugarTuristico);
         this.tipoEmbarcacion = tipoEmbarcacion;
         this.personasAbordo = personasAbordo;
-    }
-
-    @Override
-    public void mostrarInformacion () {
-        super.mostrarInformacion();
-        System.out.println("Tipo de embarcacion: " + getTipoEmbarcacion());
-        System.out.println("Personas Abordo: " + getPersonasAbordo());
     }
 
 
@@ -48,7 +36,7 @@ public class PaseoLacustre extends ServicioTuristico {
     }
 
     @Override
-    public String toString() {
-        return super.toString() + " | Tipo de Embarcacion: " + tipoEmbarcacion + " | Personas Abordo: " + personasAbordo +" |";
+    public void mostrarResumen() {
+        System.out.println("|Nombre Del Tour: " + getNombre() + "| Duracion Del Tour: " + getDuracionHoras() + " Horas" + "| Lugar Turistico: " + getLugarTuristico() + "| Tipo de Embarcacion: " + tipoEmbarcacion + "| Personas abordo: " + personasAbordo + " Personas |");
     }
 }

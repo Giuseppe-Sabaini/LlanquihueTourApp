@@ -12,21 +12,11 @@ public class ExcursionCultural extends ServicioTuristico {
     private String lugarHistorico;
     private String ciudadActual;
 
-    public ExcursionCultural(String nombre, int duracionHoras) {
-        super(nombre, duracionHoras);
-    }
 
-    public ExcursionCultural(String nombre, int duracionHoras, String lugarHistorico, String ciudadActual) {
-        super(nombre, duracionHoras);
+    public ExcursionCultural(String nombre, int duracionHoras, String lugarTuristico, String lugarHistorico, String ciudadActual) {
+        super(nombre, duracionHoras, lugarTuristico);
         this.lugarHistorico = lugarHistorico;
         this.ciudadActual = ciudadActual;
-    }
-
-    @Override
-    public void mostrarInformacion () {
-        super.mostrarInformacion();
-        System.out.println("Lugar Historico: " + getLugarHistorico());
-        System.out.println("Ciudad Actual: " + getCiudadActual());
     }
 
 
@@ -48,7 +38,9 @@ public class ExcursionCultural extends ServicioTuristico {
     }
 
     @Override
-    public String toString() {
-        return super.toString() + " | Lugar Historico: " + lugarHistorico + " | Ciudad Actual: " + ciudadActual + " |";
+    public void mostrarResumen() {
+
+        System.out.println("");
+        System.out.println("|Nombre Del Tour: " + getNombre() + "| Duracion Del Tour: " + getDuracionHoras() + " Horas" + "| Lugar Turistico: " + getLugarTuristico() + "| Lugar Historico: " + lugarHistorico + "| Ciudad Actual: " + ciudadActual + " |");
     }
 }

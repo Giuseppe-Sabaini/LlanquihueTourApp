@@ -12,21 +12,16 @@ public class RutaGastronomica extends ServicioTuristico {
     private int numeroDeParadas;
     private String comidaConsumida;
 
-    public RutaGastronomica(String nombre, int duracionHoras) {
-        super(nombre, duracionHoras);
-    }
-
-    public RutaGastronomica(String nombre, int duracionHoras, int numeroDeParadas, String comidaConsumida) {
-        super(nombre, duracionHoras);
+    public RutaGastronomica(String nombre, int duracionHoras, String lugarTuristico, int numeroDeParadas, String comidaConsumida) {
+        super(nombre, duracionHoras, lugarTuristico);
         this.numeroDeParadas = numeroDeParadas;
         this.comidaConsumida = comidaConsumida;
     }
 
-    @Override
-    public void mostrarInformacion(){
-        super.mostrarInformacion();
-        System.out.println("Numero de paradas: " + getNumeroDeParadas());
-        System.out.println("Comida Consumida: " + getComidaConsumida());
+    public RutaGastronomica(String nombre, int duracionHoras, String lugarTuristico ) {
+        super(nombre, duracionHoras, lugarTuristico);
+        this.numeroDeParadas = numeroDeParadas;
+        this.comidaConsumida = comidaConsumida;
     }
 
 
@@ -46,8 +41,12 @@ public class RutaGastronomica extends ServicioTuristico {
         this.comidaConsumida = comidaConsumida;
     }
 
+
+
     @Override
-    public String toString() {
-        return super.toString() + " | Numero de veces Paradas: " + numeroDeParadas + " | Comida Consumida: " + comidaConsumida + " |";
+    public void mostrarResumen() {
+        System.out.println("|Nombre Del Tour: " + getNombre() + "| Duracion del Tour: " + getDuracionHoras() + " horas" + "| Lugar Turistico: " + getLugarTuristico() + "| Numero de paradas del Tour: " + numeroDeParadas + "| Comida Consumida: " + comidaConsumida + " |");
+
     }
 }
+

@@ -4,25 +4,30 @@ package model;
  * Representa un servicio turistico.
  * Contiene la informacion basica compartida por todos los servicios
  * turisticos, como el nombre y la duracion en horas.
+ * Y contiene un implements de una interface llamada Registrable
  *
  * @Author Giuseppe Sabaini
  * @Version 1.0
  */
 
-public class ServicioTuristico {
+public class ServicioTuristico implements Registrable {
     private String nombre;
     private int duracionHoras;
+    private String lugarTuristico;
 
-    public ServicioTuristico(String nombre, int duracionHoras) {
+    public ServicioTuristico(String nombre, int duracionHoras, String lugarTuristico) {
         this.nombre = nombre;
         this.duracionHoras = duracionHoras;
+        this.lugarTuristico = lugarTuristico;
     }
 
 
-    public void mostrarInformacion() {
-        System.out.println("Nombre del Servicio: " + getNombre());
-        System.out.println("Duracion del Viaje: " + getDuracionHoras() + " horas");
+    public String getLugarTuristico() {
+        return lugarTuristico;
+    }
 
+    public void setLugarTuristico(String lugarTuristico) {
+        this.lugarTuristico = lugarTuristico;
     }
 
     public String getNombre() {
@@ -41,10 +46,12 @@ public class ServicioTuristico {
         this.duracionHoras = duracionHoras;
     }
 
-    @Override
-    public String toString() {
-        return "Nombre del Servicio: " + nombre + " | Duracion en horas del Tour: " + duracionHoras;
-    }
 
+    @Override
+    public void mostrarResumen() {
+
+        System.out.println("| Mostrando nombre Del tour: " + nombre + "| Duracion Del Viaje: " + duracionHoras + "| Lugar Turistico: " + lugarTuristico);
+
+    }
 
 }
