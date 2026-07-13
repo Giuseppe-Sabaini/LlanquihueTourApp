@@ -11,18 +11,19 @@
 
 # Descripcion general del sistema
 Este proyecto corresponde a la evaluacion de la semana 6 de la asignatura Desarollo Orientado a Objetos, el Proyecto es una agencia de tour llamada 
-Llanquihue, que los datos de sus Excursiones Culturales, PaseosLacustres, y RutasGastronomicas, Este proyecto Aplica los principios de Encapsulamiento, Herencia, Super, ArrayList, mostrando toda la informacion por consola.
+Llanquihue, que los datos de sus Excursiones Culturales, PaseosLacustres, y RutasGastronomicas, Este proyecto Aplica los principios de Encapsulamiento, Herencia, Super, ArrayList, mostrando toda la informacion por un JFrame, permitiendo ver el historial de Excursiones y Agregar Excursiones.
 
-Proyecto Actualizado, Ahora añade metodo de Polimorfismo (mostrarInformacion()), que permite la sobrescritura.
+Proyecto Actualizado, Ahora añade interface con el metodo mostrarResumen() y el metodo instanceof, tambien se agrego un JFrame que mostrara la informacion
+de cada Excursion y permitira agregar mas Excursiones.
 ***
 
 # 🧱 Estructura General del Proyecto
 
 ```text
 📁 src/
-├── data/         # Archivo con la clase (GestorServicios)
-├── model/       # Archivo con las clases de dominio (Excursion Cultural, PaseoLacustre, RutaGastronomica, ServicioTuristico)
-├── ui/           # Archivo con la clase principal (Main)
+├── data/         # Archivo con la clase (GestorEntidades)
+├── model/       # Archivo con las clases de dominio (Excursion Cultural, PaseoLacustre, RutaGastronomica, ServicioTuristico, Registrable)
+├── ui/           # Archivo con la clase principal (Main y VentanaPrincipal)
 ```
 
 # ⚙️ Instrucciones para clonar y ejecutar el proyecto
